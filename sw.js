@@ -1,5 +1,5 @@
 // Service worker: deixa o app abrir sem internet.
-const CACHE = "vazamentos-v2";
+const CACHE = "vazamentos-v3";
 const SHELL = ["./", "index.html", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png", "icons/maskable-512.png", "icons/apple-touch-icon.png", "icons/favicon.png"];
 
 self.addEventListener("install", e => {
@@ -21,7 +21,7 @@ self.addEventListener("fetch", e => {
   }
   if (url.origin !== location.origin) return;
   // arquivos do app: rede primeiro (pega atualizações), cache se estiver offline
-  e.respondWith(fetch(req).then(r => {
+  e.respondWith(fetch(req, { cache: "no-cache" }).then(r => {
     if (r.ok) { const cp = r.clone(); caches.open(CACHE).then(c => c.put(req, cp)); }
     return r;
   }).catch(() => caches.match(req, { ignoreSearch: true }).then(hit => hit || caches.match("index.html"))));
