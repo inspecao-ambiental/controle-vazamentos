@@ -1,7 +1,7 @@
 {
   "name": "Controle de Vazamentos",
   "short_name": "Vazamentos",
-  "description": "Inspeção diária de vazamentos em compressores, geradores, torres de iluminação e PTAs.",
+  "description": "Inspeção diária de vazamentos em compressores, geradores, torres de iluminação e PEMTs.",
   "lang": "pt-BR",
   "start_url": "./",
   "scope": "./",

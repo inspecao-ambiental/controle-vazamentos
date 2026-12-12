@@ -197,7 +197,7 @@ input:focus-visible,textarea:focus-visible,select:focus-visible,button:focus-vis
           <button type="button" data-v="compressor" aria-pressed="false">Compressor</button>
           <button type="button" data-v="gerador" aria-pressed="false">Gerador</button>
           <button type="button" data-v="torre" aria-pressed="false">Torre de Iluminação</button>
-          <button type="button" data-v="pta" aria-pressed="false">PTA</button>
+          <button type="button" data-v="pta" aria-pressed="false">PEMT</button>
         </div>
       </div>
       <div class="field"><label for="f-tag">TAG / Nº de patrimônio</label><input type="text" id="f-tag" class="mono" autocapitalize="characters"></div>
@@ -237,7 +237,7 @@ input:focus-visible,textarea:focus-visible,select:focus-visible,button:focus-vis
         <button type="button" data-v="compressor" aria-pressed="false">Compressor</button>
         <button type="button" data-v="gerador" aria-pressed="false">Gerador</button>
         <button type="button" data-v="torre" aria-pressed="false">Torre</button>
-        <button type="button" data-v="pta" aria-pressed="false">PTA</button>
+        <button type="button" data-v="pta" aria-pressed="false">PEMT</button>
         <button type="button" data-v="nc" aria-pressed="false">Só com NC</button>
       </div>
       <div class="hist" id="hist"><div class="empty">Carregando…</div></div>
@@ -266,7 +266,7 @@ input:focus-visible,textarea:focus-visible,select:focus-visible,button:focus-vis
       </div>
       <div class="row2">
         <div class="field"><label for="c-eq">Equipamento</label>
-          <select id="c-eq"><option value="">Todos</option><option value="compressor">Compressor</option><option value="gerador">Gerador</option><option value="torre">Torre de Iluminação</option><option value="pta">PTA</option></select>
+          <select id="c-eq"><option value="">Todos</option><option value="compressor">Compressor</option><option value="gerador">Gerador</option><option value="torre">Torre de Iluminação</option><option value="pta">PEMT</option></select>
         </div>
         <div class="field"><label for="c-turno">Turno</label>
           <select id="c-turno"><option value="">Todos</option><option>Manhã</option><option>Tarde</option><option>Noite</option></select>
@@ -354,7 +354,7 @@ const EQUIP = {
     "Bateria sem vazamento de eletrólito",
     "Bacia interna (chassi) sem acúmulo de líquidos e com dreno fechado",
     "Estabilizadores apoiados sem danificar a bandeja ou manta de contenção"]},
-  pta:{nome:"PTA – Plataforma de Trabalho Aéreo",itens:[
+  pta:{nome:"PEMT – Plataforma Elevatória Móvel de Trabalho",itens:[
     "Reservatório hidráulico sem vazamento; tampa fechada; nível correto",
     "Cilindros de elevação, lança e direção sem vazamento nas hastes e vedações",
     "Mangueiras hidráulicas sem trincas, bolhas, abrasão ou gotejamento",
@@ -363,7 +363,7 @@ const EQUIP = {
     "Motores de tração / redutores sem vazamento de óleo",
     "Motor a combustão (se diesel/GLP): sem vazamento de óleo ou combustível",
     "Baterias (se elétrica): sem vazamento de eletrólito, tampas fechadas",
-    "Piso sob a PTA sem manchas após o período de estacionamento",
+    "Piso sob a PEMT sem manchas após o período de estacionamento",
     "Estabilizadores / patolas (se houver) sem vazamento hidráulico"]}
 };
 const GERAL = [
